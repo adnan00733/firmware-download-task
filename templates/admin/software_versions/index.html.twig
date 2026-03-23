@@ -1,0 +1,58 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Admin Panel{% endblock %}
+
+{% block body %}
+    <section class="admin-shell">
+        <div class="toolbar">
+            <div>
+                <p class="eyebrow">Admin Panel</p>
+                <h1>Software versions</h1>
+                <p class="lead">Manage the firmware dataset that powers the customer download flow.</p>
+            </div>
+            <div class="toolbar-actions">
+                <a class="button-secondary" href="{{ path('app_software_download') }}">Customer page</a>
+                <a class="button-primary" href="{{ path('admin_software_versions_new') }}">Add entry</a>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>System version</th>
+                        <th>System version alt</th>
+                        <th>Latest</th>
+                        <th>ST</th>
+                        <th>GD</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in items %}
+                        <tr>
+                            <td>{{ item.name }}</td>
+                            <td>{{ item.systemVersion }}</td>
+                            <td>{{ item.systemVersionAlt }}</td>
+                            <td>{{ item.latest ? 'Yes' : 'No' }}</td>
+                            <td>{{ item.st ? 'Yes' : 'No' }}</td>
+                            <td>{{ item.gd ? 'Yes' : 'No' }}</td>
+                            <td class="row-actions">
+                                <a href="{{ path('admin_software_versions_edit', { id: item.id }) }}">Edit</a>
+                                <form method="post" action="{{ path('admin_software_versions_delete', { id: item.id }) }}" onsubmit="return confirm('Delete this entry?');">
+                                    <input type="hidden" name="_token" value="{{ csrf_token('delete_' ~ item.id) }}">
+                                    <button type="submit" class="link-button">Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+                    {% else %}
+                        <tr>
+                            <td colspan="7">No entries found.</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+{% endblock %}

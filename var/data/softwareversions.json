@@ -1,0 +1,1162 @@
+[
+    {
+        "id": "6be92035b0862c0d",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.2.mmi.c",
+        "system_version_alt": "3.1.1.2.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "6b07e222252cddf7",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.4.mmi.c",
+        "system_version_alt": "3.1.1.4.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "a63f790cd130920b",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.4t.mmi.c",
+        "system_version_alt": "3.1.1.4t.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "1bda965f5c1e682b",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.5t.mmi.c",
+        "system_version_alt": "3.1.1.5t.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "ad5c0525b54780a5",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.6s.mmi.c",
+        "system_version_alt": "3.1.1.6s.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "080bc0d9a5c79535",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.7.mmi.c",
+        "system_version_alt": "3.1.1.7.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "1668c27fb8be3a8d",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.7R4.mmi.c",
+        "system_version_alt": "3.1.1.7R4.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "18b95bb187c54108",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.8.mmi.c",
+        "system_version_alt": "3.1.1.8.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "7b0a8785474cfc6c",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.8R4.mmi.c",
+        "system_version_alt": "3.1.1.8R4.mmi.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "c4c8a0dd2b5aa10f",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.1.1.9.mmipri.c",
+        "system_version_alt": "3.1.1.9.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "5df391bc2649e2b6",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.2.0.mmipri.c",
+        "system_version_alt": "3.2.0.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "6bc4367e73693da6",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.0.mmipri.c",
+        "system_version_alt": "3.3.0.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "cc9c0a087e3f31f8",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.1.mmipri.c",
+        "system_version_alt": "3.3.1.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "535f8982f5e6896a",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.2.mmipri.c",
+        "system_version_alt": "3.3.2.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "47fc6cbb0459fe06",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.3.mmipri.c",
+        "system_version_alt": "3.3.3.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "e3d126f7b61e2541",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.4.mmipri.c",
+        "system_version_alt": "3.3.4.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "b509c41943c74d3f",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.5.mmipri.c",
+        "system_version_alt": "3.3.5.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "5f441e74fb2df142",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.6.mmipri.c",
+        "system_version_alt": "3.3.6.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "https://drive.google.com/drive/folders/1wXfribAWWliCvUMQEtdDrnki3he9EKCK",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "e515c894e0f47005",
+        "name": "MMI Prime CIC",
+        "system_version": "v3.3.7.mmipri.c",
+        "system_version_alt": "3.3.7.mmipri.c",
+        "link": "https://drive.google.com/drive/folders/1SRkHReNFxeAl6mXzOiwyXcdv9CIdPWyE",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "cce106281e9bbfb4",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.4.mmi.b",
+        "system_version_alt": "3.1.1.4.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "5847deb96bbb983b",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.4t.mmi.b",
+        "system_version_alt": "3.1.1.4t.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "4d8472250f13ee94",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.5t.mmi.b",
+        "system_version_alt": "3.1.1.5t.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "2bdc52a295bf7102",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.5t4.mmi.b",
+        "system_version_alt": "3.1.1.5t4.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "9815e9bd3118278d",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.6s.mmi.b",
+        "system_version_alt": "3.1.1.6s.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "067d0a51b5db54e2",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.7.mmi.b",
+        "system_version_alt": "3.1.1.7.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "df1595fc6d82e30f",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.7R4.mmi.b",
+        "system_version_alt": "3.1.1.7R4.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "5ad65bd2949df3f5",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.8.mmi.b",
+        "system_version_alt": "3.1.1.8.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "a76245b95f7ccf11",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.8R4.mmi.b",
+        "system_version_alt": "3.1.1.8R4.mmi.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "19ff2898749508de",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.1.1.9.mmipri.b",
+        "system_version_alt": "3.1.1.9.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "5c1a195cc881eec9",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.2.0.mmipri.b",
+        "system_version_alt": "3.2.0.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "9e778f7133fe8d70",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.0.mmipri.b",
+        "system_version_alt": "3.3.0.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "cb0391bf678175da",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.1.mmipri.b",
+        "system_version_alt": "3.3.1.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "257cbda2c3921752",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.2.mmipri.b",
+        "system_version_alt": "3.3.2.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "21239cd2c01e4481",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.3.mmipri.b",
+        "system_version_alt": "3.3.3.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "21cada3393d36a6a",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.4.mmipri.b",
+        "system_version_alt": "3.3.4.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "054e76b6b08bb980",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.5.mmipri.b",
+        "system_version_alt": "3.3.5.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "7fb8e255dfcb4ac9",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.6.mmipri.b",
+        "system_version_alt": "3.3.6.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "https://drive.google.com/drive/folders/1Bk3ZdyrpsWRT0R3fN7jCYEhnRT1YcEYg",
+        "gd": "https://drive.google.com/drive/folders/1Rv6pVyo2qy0rAIkEVUFJwyItWsRLuiuE",
+        "latest": false
+    },
+    {
+        "id": "6687a4d45692d752",
+        "name": "MMI Prime NBT",
+        "system_version": "v3.3.7.mmipri.b",
+        "system_version_alt": "3.3.7.mmipri.b",
+        "link": "https://drive.google.com/drive/folders/1PyoGrao0HT1Nh9RIlYiEoYIODF9xgoJL",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "84c656ebe3f6654e",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.2.mmi.e",
+        "system_version_alt": "3.1.1.2.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "493e33e9c66f3963",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.4.mmi.e",
+        "system_version_alt": "3.1.1.4.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "02811a1742c457dc",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.4t1.mmi.e",
+        "system_version_alt": "3.1.1.4t1.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "304294d00482bfd7",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.5t.mmi.e",
+        "system_version_alt": "3.1.1.5t.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "08663f0df84c8b04",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.6.mmi.e",
+        "system_version_alt": "3.1.1.6.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "dd0a84f3a666bc26",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.6s.mmi.e",
+        "system_version_alt": "3.1.1.6s.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "fdc91f06e993f3e6",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.7.mmi.e",
+        "system_version_alt": "3.1.1.7.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "e6c329a434b01a13",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.7R4.mmi.e",
+        "system_version_alt": "3.1.1.7R4.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "32b7059e62547349",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.8.mmi.e",
+        "system_version_alt": "3.1.1.8.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "a5c219b3255fc794",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.8R4.mmi.e",
+        "system_version_alt": "3.1.1.8R4.mmi.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "18fae912f3a8012c",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.1.1.9.mmipri.e",
+        "system_version_alt": "3.1.1.9.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "1c1ecfe46ceb4422",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.2.0.mmipri.e",
+        "system_version_alt": "3.2.0.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "60a1d9b3b6e9bf9f",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.0.mmipri.e",
+        "system_version_alt": "3.3.0.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "d366fbf458f800f3",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.1.mmipri.e",
+        "system_version_alt": "3.3.1.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "d548edfcfa2051c4",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.2.mmipri.e",
+        "system_version_alt": "3.3.2.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "21e71f52b54a019f",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.3.mmipri.e",
+        "system_version_alt": "3.3.3.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "53d7dd929ba6fe66",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.4.mmipri.e",
+        "system_version_alt": "3.3.4.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "56988ffa4d4e76eb",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.5.mmipri.e",
+        "system_version_alt": "3.3.5.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "1454309587ed4563",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.6.mmipri.e",
+        "system_version_alt": "3.3.6.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "https://drive.google.com/drive/folders/1B6xGokuf5pzV1Y4qZBYlcQ-8uK99Yfff",
+        "gd": "https://drive.google.com/drive/folders/1L7Uj4H4La8OMguKGtI0M0b4_DZcFqDlU",
+        "latest": false
+    },
+    {
+        "id": "4fe188739bbd44af",
+        "name": "MMI Prime EVO",
+        "system_version": "v3.3.7.mmipri.e",
+        "system_version_alt": "3.3.7.mmipri.e",
+        "link": "https://drive.google.com/drive/folders/1F8hm9jIN9vPwxEv2Dqk9ABBxZoqrSQyS",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "d1c1b9ebe5aaa9ec",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.1.1.8R1.mmipro.c",
+        "system_version_alt": "3.1.1.8R1.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "87a074dd0575d04c",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.1.1.8R3.mmipro.c",
+        "system_version_alt": "3.1.1.8R3.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "2b451bfdfef30428",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.1.1.8R4.mmipro.c",
+        "system_version_alt": "3.1.1.8R4.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "16f1db7e735f40ce",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.1.1.9.mmipro.c",
+        "system_version_alt": "3.1.1.9.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "657b35c28638a98c",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.2.0.mmipro.c",
+        "system_version_alt": "3.2.0.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "5d0f46edab108614",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.0.mmipro.c",
+        "system_version_alt": "3.3.0.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "57f873191b4d4be0",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.1.mmipro.c",
+        "system_version_alt": "3.3.1.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "5e91112f21859e6a",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.2.mmipro.c",
+        "system_version_alt": "3.3.2.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "26d17834e61817f9",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.3.mmipro.c",
+        "system_version_alt": "3.3.3.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "a575920f43579b86",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.4.mmipro.c",
+        "system_version_alt": "3.3.4.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "2cc71a2374805c4b",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.5.mmipro.c",
+        "system_version_alt": "3.3.5.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "a02b7205ae1abfac",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.6.mmipro.c",
+        "system_version_alt": "3.3.6.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "https://drive.google.com/drive/folders/1tP5HBhEgZnS4e8boX4MNut1ZZMtObfwD",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "44194bc7b3e2cc48",
+        "name": "MMI PRO CIC",
+        "system_version": "v3.3.7.mmipro.c",
+        "system_version_alt": "3.3.7.mmipro.c",
+        "link": "https://drive.google.com/drive/folders/1CGC4iZoX2uvuiMUsA7AYp8n6roc602jJ",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "8802c1cd4ea07d2c",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.1.1.8R1.mmipro.b",
+        "system_version_alt": "3.1.1.8R1.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "3a40c953cf607637",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.1.1.8R3.mmipro.b",
+        "system_version_alt": "3.1.1.8R3.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "3848a375e2892e73",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.1.1.8R4.mmipro.b",
+        "system_version_alt": "3.1.1.8R4.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "b73fec2c6d42335e",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.1.1.9.mmipro.b",
+        "system_version_alt": "3.1.1.9.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "54797af308a66f87",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.2.0.mmipro.b",
+        "system_version_alt": "3.2.0.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "ea953d3a997406df",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.0.mmipro.b",
+        "system_version_alt": "3.3.0.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "2fe562c7c1be4662",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.1.mmipro.b",
+        "system_version_alt": "3.3.1.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "98a0329d7fbbd559",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.2.mmipro.b",
+        "system_version_alt": "3.3.2.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "8aaa70efd5e771ab",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.3.mmipro.b",
+        "system_version_alt": "3.3.3.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "7d64bba61820f6c6",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.4.mmipro.b",
+        "system_version_alt": "3.3.4.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "86cccf60f82e9471",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.4.mmipro.b",
+        "system_version_alt": "3.3.4.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "f8d6a8858605acf2",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.5.mmipro.b",
+        "system_version_alt": "3.3.5.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "4bc2f78baaf9f063",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.6.mmipro.b",
+        "system_version_alt": "3.3.6.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "https://drive.google.com/drive/folders/1rCgqberGLDSj9yn2McHVDc-0ydphqHRw",
+        "gd": "https://drive.google.com/drive/folders/1bd61AefAypTICA2PFfJw_5Ly3RCSRkqh",
+        "latest": false
+    },
+    {
+        "id": "4d71ec14f42429cf",
+        "name": "MMI PRO NBT",
+        "system_version": "v3.3.7.mmipro.b",
+        "system_version_alt": "3.3.7.mmipro.b",
+        "link": "https://drive.google.com/drive/folders/1gwe0Bmq5m1V0oSGjCWDzPIlkqc7dqm3f",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "3ec2445e5df0c255",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.1.1.8R3.mmipro.e",
+        "system_version_alt": "3.1.1.8R3.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "8dae4f75f9bcfa4e",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.1.1.8R4.mmipro.e",
+        "system_version_alt": "3.1.1.8R4.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "9e5fe63ebc594b57",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.1.1.8R1.mmipro.e",
+        "system_version_alt": "3.1.1.8R1.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "345ef54b26220e49",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.1.1.9.mmipro.e",
+        "system_version_alt": "3.1.1.9.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "995e100294b801ca",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.2.0.mmipro.e",
+        "system_version_alt": "3.2.0.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "d04b9f19a1e48832",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.0.mmipro.e",
+        "system_version_alt": "3.3.0.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "6981178c3c002883",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.1.mmipro.e",
+        "system_version_alt": "3.3.1.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "be108e61c42d69ef",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.2.mmipro.e",
+        "system_version_alt": "3.3.2.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "e1a7dc8e19d06172",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.3.mmipro.e",
+        "system_version_alt": "3.3.3.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "415d1fcf1f0220b1",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.4.mmipro.e",
+        "system_version_alt": "3.3.4.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "cd25526404682168",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.5.mmipro.e",
+        "system_version_alt": "3.3.5.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "7a0b2518e60e6d49",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.6.mmipro.e",
+        "system_version_alt": "3.3.6.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "https://drive.google.com/drive/folders/1qsKnjRagUMDDJac6ek4rHwYmKEDOlxB7",
+        "gd": "https://drive.google.com/drive/folders/1y2YKwsdAn9hllyBqcR_jPXIZh1CWuP1w",
+        "latest": false
+    },
+    {
+        "id": "31bdc1135bf6b6db",
+        "name": "MMI PRO EVO",
+        "system_version": "v3.3.7.mmipro.e",
+        "system_version_alt": "3.3.7.mmipro.e",
+        "link": "https://drive.google.com/drive/folders/1Mx1ysAA6_CL8Cx0dva4BSaiT_Bgsypb3",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "d6cab43b4410306c",
+        "name": "LCI MMI Prime CIC",
+        "system_version": "v3.4.1.mmiprixu.b",
+        "system_version_alt": "3.4.1.mmiprixu.b",
+        "link": "",
+        "st": "https://drive.google.com/drive/folders/1Hl3h1Az7vYzCiUO9RD8x6mvbF_pFAqJS",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "84a38390c0cbe949",
+        "name": "LCI MMI Prime CIC",
+        "system_version": "v3.4.2.mmiprilci",
+        "system_version_alt": "3.4.2.mmiprilci",
+        "link": "",
+        "st": "https://drive.google.com/drive/folders/1Hl3h1Az7vYzCiUO9RD8x6mvbF_pFAqJS",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "0ba6bef18ec2115a",
+        "name": "LCI MMI Prime CIC",
+        "system_version": "v3.4.4.mmiprilci",
+        "system_version_alt": "3.4.4.mmiprilci",
+        "link": "",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "4e3833261bd2f926",
+        "name": "LCI MMI Prime NBT",
+        "system_version": "v3.4.1.mmiprixu.b",
+        "system_version_alt": "3.4.1.mmiprixu.b",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1y7pX-EiPzHtV9x29VregYmu8F9q6IGsG",
+        "latest": false
+    },
+    {
+        "id": "460fb1c4bfb92119",
+        "name": "LCI MMI Prime NBT",
+        "system_version": "v3.4.2.mmiprilci",
+        "system_version_alt": "3.4.2.mmiprilci",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1y7pX-EiPzHtV9x29VregYmu8F9q6IGsG",
+        "latest": false
+    },
+    {
+        "id": "bb0fdfec4df99b4d",
+        "name": "LCI MMI Prime NBT",
+        "system_version": "v3.4.4.mmiprilci",
+        "system_version_alt": "3.4.4.mmiprilci",
+        "link": "",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "fb998fd891815f7e",
+        "name": "LCI MMI Prime EVO",
+        "system_version": "v3.4.1.mmiprixu.b",
+        "system_version_alt": "3.4.1.mmiprixu.b",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1cG7ECeagNhRDC0VybI-nkjW7MGxxqMDQ",
+        "latest": false
+    },
+    {
+        "id": "90792fec37445c70",
+        "name": "LCI MMI Prime EVO",
+        "system_version": "v3.4.2.mmiprilci",
+        "system_version_alt": "3.4.2.mmiprilci",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1cG7ECeagNhRDC0VybI-nkjW7MGxxqMDQ",
+        "latest": false
+    },
+    {
+        "id": "f82e0bd11273cf4d",
+        "name": "LCI MMI Prime EVO",
+        "system_version": "v3.4.4.mmiprilci",
+        "system_version_alt": "3.4.4.mmiprilci",
+        "link": "",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "1aeebd27f0ca1c8e",
+        "name": "LCI MMI PRO CIC",
+        "system_version": "v3.4.1.mmiproxu.b",
+        "system_version_alt": "3.4.1.mmiproxu.b",
+        "link": "",
+        "st": "https://drive.google.com/drive/folders/10QQWbjgQg_Gt5vZruZzJkeU_9qYg8YYn",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "eae591d7d58fb651",
+        "name": "LCI MMI PRO CIC",
+        "system_version": "v3.4.2.mmiprolci",
+        "system_version_alt": "3.4.2.mmiprolci",
+        "link": "",
+        "st": "https://drive.google.com/drive/folders/10QQWbjgQg_Gt5vZruZzJkeU_9qYg8YYn",
+        "gd": "",
+        "latest": false
+    },
+    {
+        "id": "6c0f5b99ead99897",
+        "name": "LCI MMI PRO CIC",
+        "system_version": "v3.4.4.mmiprolci",
+        "system_version_alt": "3.4.4.mmiprolci",
+        "link": "",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "003b7295d209c059",
+        "name": "LCI MMI PRO NBT",
+        "system_version": "v3.4.1.mmiproxu.b",
+        "system_version_alt": "3.4.1.mmiproxu.b",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1vaffOAawGnKXnkEKcA6d39JhtOTLwfJV",
+        "latest": false
+    },
+    {
+        "id": "34e58f94ae7f7647",
+        "name": "LCI MMI PRO NBT",
+        "system_version": "v3.4.2.mmiprolci",
+        "system_version_alt": "3.4.2.mmiprolci",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1vaffOAawGnKXnkEKcA6d39JhtOTLwfJV",
+        "latest": false
+    },
+    {
+        "id": "46bca4adf10d4aa6",
+        "name": "LCI MMI PRO NBT",
+        "system_version": "v3.4.4.mmiprolci",
+        "system_version_alt": "3.4.4.mmiprolci",
+        "link": "",
+        "st": "",
+        "gd": "",
+        "latest": true
+    },
+    {
+        "id": "84eb4d0cfae7eaa5",
+        "name": "LCI MMI PRO EVO",
+        "system_version": "v3.4.1.mmiproxu.b",
+        "system_version_alt": "3.4.1.mmiproxu.b",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1Xgj1DXUHMbQON6Sm_wYB76H04HkYBNHV",
+        "latest": false
+    },
+    {
+        "id": "c5086fb4025c9c7e",
+        "name": "LCI MMI PRO EVO",
+        "system_version": "v3.4.2.mmiprolci",
+        "system_version_alt": "3.4.2.mmiprolci",
+        "link": "",
+        "st": "",
+        "gd": "https://drive.google.com/drive/folders/1Xgj1DXUHMbQON6Sm_wYB76H04HkYBNHV",
+        "latest": false
+    },
+    {
+        "id": "2e69d2c1031b236b",
+        "name": "LCI MMI PRO EVO",
+        "system_version": "v3.4.4.mmiprolci",
+        "system_version_alt": "3.4.4.mmiprolci",
+        "link": "",
+        "st": "",
+        "gd": "",
+        "latest": true
+    }
+]

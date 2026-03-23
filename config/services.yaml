@@ -1,0 +1,16 @@
+parameters:
+  app.software_versions_storage_path: '%kernel.project_dir%/var/data/softwareversions.json'
+  app.software_versions_seed_path: '%kernel.project_dir%/softwareversions.json'
+
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    bind:
+      string $appSoftwareVersionsStoragePath: '%app.software_versions_storage_path%'
+      string $appSoftwareVersionsSeedPath: '%app.software_versions_seed_path%'
+
+  'App\':
+    resource: '../src/'
+    exclude:
+      - '../src/Kernel.php'

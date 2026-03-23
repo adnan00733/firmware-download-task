@@ -1,0 +1,59 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block body %}
+    <section class="admin-shell">
+        <div class="toolbar">
+            <div>
+                <p class="eyebrow">Admin Panel</p>
+                <h1>{{ title }}</h1>
+                <p class="lead">The save action updates the live dataset used by the customer-facing lookup.</p>
+            </div>
+            <div class="toolbar-actions">
+                <a class="button-secondary" href="{{ path('admin_software_versions_index') }}">Back to list</a>
+            </div>
+        </div>
+
+        <div class="form-card">
+            {{ form_start(form, { attr: { id: 'software-version-form', class: 'stack-lg' } }) }}
+                <div class="field-grid">
+                    {{ form_row(form.name) }}
+                    {{ form_row(form.systemVersion) }}
+                    {{ form_row(form.systemVersionAlt) }}
+                    {{ form_row(form.link) }}
+                    {{ form_row(form.st) }}
+                    {{ form_row(form.gd) }}
+                </div>
+                <div class="checkbox-row">
+                    {{ form_row(form.latest) }}
+                </div>
+                {{ form_row(form.notes) }}
+                <div class="actions-row">
+                    <button type="submit" class="button-primary">Save entry</button>
+                </div>
+            {{ form_end(form) }}
+        </div>
+    </section>
+
+    <script>
+        const systemVersion = document.getElementById('software_version_systemVersion');
+        const systemVersionAlt = document.getElementById('software_version_systemVersionAlt');
+
+        if (systemVersion && systemVersionAlt) {
+            systemVersion.addEventListener('input', () => {
+                if (!systemVersionAlt.dataset.touched && systemVersion.value) {
+                    systemVersionAlt.value = systemVersion.value.replace(/^[vV]/, '');
+                }
+            });
+
+            systemVersionAlt.addEventListener('input', () => {
+                if (systemVersionAlt.value !== '') {
+                    systemVersionAlt.dataset.touched = '1';
+                } else {
+                    delete systemVersionAlt.dataset.touched;
+                }
+            });
+        }
+    </script>
+{% endblock %}

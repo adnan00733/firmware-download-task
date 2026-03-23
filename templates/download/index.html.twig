@@ -1,0 +1,94 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Software Download{% endblock %}
+
+{% block body %}
+    <section class="hero-card">
+        <p class="eyebrow">Firmware Finder</p>
+        <h1>Update the software for your CarPlay / Android Auto MMI</h1>
+        <p class="lead">
+            Enter your current software and hardware version to get the correct download links for your device.
+        </p>
+
+        {{ form_start(lookupForm, { attr: { id: 'software-lookup-form', class: 'stack-lg' } }) }}
+            <div class="field-grid">
+                {{ form_row(lookupForm.version) }}
+                {{ form_row(lookupForm.mcuVersion) }}
+                {{ form_row(lookupForm.hwVersion) }}
+            </div>
+            <div class="actions-row">
+                <button type="submit" class="button-primary">Check</button>
+                <a class="button-secondary" href="{{ path('admin_software_versions_index') }}">Admin panel</a>
+            </div>
+        {{ form_end(lookupForm) }}
+
+        <div id="lookup-result" class="result-panel is-hidden"></div>
+
+        <div class="help-block">
+            <h2>Where do I find my current software?</h2>
+            <p>You can find it in MMI settings, then System, then System/Firmware version.</p>
+        </div>
+
+        <div class="warning-card">
+            <strong>Warning!!!</strong>
+            <p>
+                Entering an incorrect software number and uploading it to another version of MMI will brick the MMI.
+                In most cases this can be reversed, but only with support assistance.
+            </p>
+            <p>
+                BimmerTech is not responsible for errors in software uploading caused by using the incorrect version.
+                After that, replacement under warranty cannot be considered.
+            </p>
+        </div>
+    </section>
+
+    <script>
+        const lookupForm = document.getElementById('software-lookup-form');
+        const resultPanel = document.getElementById('lookup-result');
+
+        lookupForm.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            resultPanel.classList.remove('is-hidden', 'is-error', 'is-success');
+            resultPanel.innerHTML = 'Checking...';
+
+            const formData = new FormData(lookupForm);
+            const payload = {
+                version: formData.get('software_lookup[version]') || '',
+                mcuVersion: formData.get('software_lookup[mcuVersion]') || '',
+                hwVersion: formData.get('software_lookup[hwVersion]') || '',
+            };
+
+            try {
+                const response = await fetch('{{ path('api_software_version') }}', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload),
+                });
+
+                const data = await response.json();
+                const isSuccess = Boolean(data.versionExist);
+                resultPanel.classList.add(isSuccess ? 'is-success' : 'is-error');
+
+                let html = '<p>' + (data.msg || 'No message received.') + '</p>';
+                const links = [];
+
+                if (data.st) {
+                    links.push('<a href="' + data.st + '" target="_blank" rel="noopener">ST Version</a>');
+                }
+
+                if (data.gd) {
+                    links.push('<a href="' + data.gd + '" target="_blank" rel="noopener">GD Version</a>');
+                }
+
+                if (links.length) {
+                    html += '<div class="download-links">' + links.join('') + '</div>';
+                }
+
+                resultPanel.innerHTML = html;
+            } catch (error) {
+                resultPanel.classList.add('is-error');
+                resultPanel.innerHTML = '<p>Failed to fetch software details. Please try again.</p>';
+            }
+        });
+    </script>
+{% endblock %}

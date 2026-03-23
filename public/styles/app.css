@@ -1,0 +1,263 @@
+:root {
+    --bg: #f6f0e8;
+    --panel: #fffdf8;
+    --ink: #1f1b18;
+    --muted: #6f665d;
+    --line: #ddd0c1;
+    --accent: #b95c32;
+    --accent-dark: #7f3416;
+    --success: #dff3e5;
+    --success-ink: #1f6a3a;
+    --error: #f7dfdf;
+    --error-ink: #912d2d;
+    --shadow: 0 18px 40px rgba(62, 35, 19, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at top left, rgba(185, 92, 50, 0.18), transparent 22rem),
+        linear-gradient(180deg, #f3eadf 0%, #f8f4ee 100%);
+}
+
+a {
+    color: var(--accent-dark);
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+.page-shell {
+    width: min(1120px, calc(100% - 2rem));
+    margin: 2rem auto 3rem;
+}
+
+.hero-card,
+.table-card,
+.form-card {
+    background: var(--panel);
+    border: 1px solid rgba(127, 52, 22, 0.12);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+.hero-card {
+    padding: 2rem;
+}
+
+.admin-shell {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 1rem;
+}
+
+.toolbar-actions,
+.actions-row,
+.row-actions,
+.download-links {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.eyebrow {
+    margin: 0 0 0.35rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.78rem;
+    color: var(--accent-dark);
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 4vw, 3.6rem);
+    line-height: 1.04;
+}
+
+.lead {
+    max-width: 48rem;
+    color: var(--muted);
+    font-size: 1.06rem;
+}
+
+.field-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.stack-lg {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.button-primary,
+.button-secondary,
+.link-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 0.8rem 1.25rem;
+    border: 1px solid transparent;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button-primary {
+    background: linear-gradient(180deg, #cb7449 0%, #9e4a27 100%);
+    color: white;
+}
+
+.button-secondary {
+    background: transparent;
+    border-color: var(--line);
+    color: var(--ink);
+}
+
+.link-button {
+    padding: 0;
+    background: transparent;
+    color: var(--accent-dark);
+    border: 0;
+}
+
+.warning-card,
+.help-block,
+.result-panel,
+.flash {
+    border-radius: 18px;
+    padding: 1rem 1.15rem;
+}
+
+.warning-card,
+.help-block {
+    background: #fff6ec;
+    border: 1px solid #f0d3b7;
+}
+
+.result-panel {
+    background: white;
+    border: 1px solid var(--line);
+}
+
+.result-panel.is-success {
+    background: var(--success);
+    color: var(--success-ink);
+    border-color: #b7dcc4;
+}
+
+.result-panel.is-error {
+    background: var(--error);
+    color: var(--error-ink);
+    border-color: #e5bbbb;
+}
+
+.is-hidden {
+    display: none;
+}
+
+.table-card,
+.form-card {
+    padding: 1.25rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.9rem 0.75rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+}
+
+.flash {
+    margin-bottom: 1rem;
+}
+
+.flash-success {
+    background: var(--success);
+    color: var(--success-ink);
+}
+
+.flash-error {
+    background: var(--error);
+    color: var(--error-ink);
+}
+
+.checkbox-row > div {
+    margin: 0;
+}
+
+.form-card label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 700;
+}
+
+.form-card input[type="text"],
+.form-card textarea,
+#software_lookup_version,
+#software_lookup_mcuVersion,
+#software_lookup_hwVersion {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 0.8rem 0.95rem;
+    background: white;
+}
+
+.form-card textarea {
+    min-height: 120px;
+}
+
+@media (max-width: 720px) {
+    .page-shell {
+        width: min(100% - 1rem, 1120px);
+        margin-top: 1rem;
+    }
+
+    .hero-card,
+    .table-card,
+    .form-card {
+        border-radius: 18px;
+    }
+
+    .toolbar {
+        align-items: start;
+        flex-direction: column;
+    }
+}
